@@ -1,0 +1,16 @@
+### Basics
+* [[The Albis Class | class-albis]]
+
+### SDK Functions
+
+**Get Leasing Rates:**
+* [[albis.getRates | albis.getRates]]
+
+**Leasing application:**
+* [[albis.saveApplication | albis.saveApplication]]
+* [[albis.findApplication | albis.findApplication]]
+* [[albis.updateApplication | albis.updateApplication]]
+
+**Other SDK functions**
+* [[albis.getLegalForms | albis.getLegalForms]]
+* [[albis.ping | albis.ping]]
