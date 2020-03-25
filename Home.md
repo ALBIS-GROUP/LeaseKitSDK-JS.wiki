@@ -30,14 +30,4 @@ After successful integration and submission of test applications, ALBIS provides
 * [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.ping | albis.ping]]
 
-## Lambda API Documentation (internal)
-
-* [[GET /v1/ping | lambda:-ping-get]] - For testing the backend and IDs
-* [[GET /v1/rate | lambda:-rate-get]] - Get a rate for specific lease parameters
-* [[/GET /v1/application| lambda:-GET-application]] - Retrieve information about an application by ID
-* [[/POST /v1/application| lambda:-create-a-leasing-application]] - Create a new application
-* [[/PUT /v1/application| lambda:-application-PUT]] - Update an existing application by ID
-* [[/GET /v1/productgroup| lambda:-GET-product-groups]] - Retrieve a list of product groups and their respective IDs
-* [[/GET /v1/legalforms| lambda:-GET-legal-forms]] - Retrieve a list of legal forms and their respective IDs
-
 
