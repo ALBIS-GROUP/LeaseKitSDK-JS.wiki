@@ -1,5 +1,7 @@
 # Info
-This SDK provides developers and shop owners the option to use the ALBIS Leasing services in a easy, streamlined and intuitive way to add leasing as a payment option.
+Add leasing next to other payment options or integrate leasing to an ERP order workflow.
+
+This SDK provides developers of eCommerce systems (e.g. shops, ERP systems) the option to use the ALBIS Leasing services in an easy, streamlined and intuitive way to add leasing as a payment option.
 
 ## AWS, Auth0 and Security
 The SDK is technically implemented securely in the AWS cloud using AWS API gateway, Lambdas and Auth0 security tokens. This means that the functions can be made available securely, quickly and with high availability. 
