@@ -4,7 +4,7 @@
 saveApplication(values) saves an application
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: "Application has been successufully sent"  
+**Returns**: "Number of created application"  
 
 | Param | Type | Description |
 | --- | --- | --- |
