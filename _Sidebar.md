@@ -8,8 +8,8 @@
 
 **Leasing application:**
 * [[albis.saveApplication | albis.saveApplication]]
-[comment]: <> [[albis.findApplication | albis.findApplication]]
-[comment]: <> [[albis.updateApplication | albis.updateApplication]]
+* [[albis.findApplication | albis.findApplication]]
+* [[albis.updateApplication | albis.updateApplication]]
 
 **Other SDK functions**
 * [[albis.getLegalForms | albis.getLegalForms]]
