@@ -23,8 +23,8 @@ After successful integration and submission of test applications, ALBIS provides
 
 ### Leasing application:
 * [[albis.saveApplication | albis.saveApplication]]
-* [[albis.findApplication | albis.findApplication]]
-* [[albis.updateApplication | albis.updateApplication]]
+<!-- * [[albis.findApplication | albis.findApplication]] -->
+<!-- * [[albis.updateApplication | albis.updateApplication]] -->
 
 ### Other SDK functions
 * [[albis.getLegalForms | albis.getLegalForms]]
