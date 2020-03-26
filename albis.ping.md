@@ -4,7 +4,7 @@
 ping() checks the connection with Albis API and shop credentials
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: <code>string</code> - "Successfully connected"  
+**Returns**: <code>string</code> - "pong"  
 **Example**  
 ```js
 ping()
