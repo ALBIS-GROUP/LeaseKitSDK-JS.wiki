@@ -7,9 +7,7 @@ The SDK is technically implemented securely in the AWS cloud using AWS API gatew
 The shop authenticates itself to use the leasing function via a Token ID provided by ALBIS after registering with ALBIS Leasing. To register, get in touch: vertrieb@albis-leasing.de.
 
 ## Interface for Testing
-The following URI is used for the connection to the test environment.
-
-A test interface is provided Für die Verbindung zur Test-Umgebung wird folgende URI verwendet: https://testschnittstelle.albis-leasing.de/shop 
+A test interface is provided. The following URI is used for the connection to the test environment: https://testschnittstelle.albis-leasing.de/shop 
 
 After successful integration and submission of test applications, ALBIS provides the URI for the live environment.
 
