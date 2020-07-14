@@ -14,9 +14,9 @@ finalPayment (if there is an opportunity to shrotening the lease term)
 | --- | --- | --- |
 | values | <code>Object</code> | An object with data for providing rate offers |
 | values.purchasePrice | <code>number</code> | Total net value of the cart [EUR] |
-| values.productGroup | <code>number</code> | Product group of chosen products FOR NOW constant 1    ~~~~~ |
+| values.productGroup | <code>number</code> | Product group of chosen products |
 | [values.downPayment] | <code>number</code> | Net value of down payment [EUR]. Default 0 |
-| values.contractType | <code>number</code> | Contract type FOR NOW contant 1                        ~~~~~ |
+| values.contractType | <code>number</code> | Contract type |
 | values.paymentMethod | <code>string</code> | Payment options - possible values: 'quarterly' or 'monthly' |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with Albis API |
 
