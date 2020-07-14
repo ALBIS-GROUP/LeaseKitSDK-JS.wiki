@@ -10,28 +10,28 @@ saveApplication(values, albisToken) saves an application
 | --- | --- | --- |
 | values | <code>Object</code> | An object with values data |
 | values.object | <code>string</code> | Name of the object (80 char max) |
-| values.purchasePrice | <code>number</code> |  |
-| values.downPayment | <code>number</code> |  |
-| values.leasePayments | <code>number</code> |  |
-| values.leaseTerm | <code>number</code> |  |
-| values.leasePaymentsWithInsurance | <code>number</code> |  |
-| values.finalPayment | <code>number</code> |  |
+| values.purchasePrice | <code>number</code> | purchase price (object value) |
+| values.downPayment | <code>number</code> | down payment |
+| values.leasePayments | <code>number</code> | lease payments (returned from getRates() method) |
+| values.leaseTerm | <code>number</code> | lease term (returned from getRates() method) |
+| values.leasePaymentsWithInsurance | <code>number</code> | lease payments with insurance (returned from getRates() method) |
+| values.finalPayment | <code>number</code> | final payment (returned from getRates() method) |
 | values.lessee | <code>Object</code> |  |
-| values.lessee.name | <code>string</code> |  |
-| values.lessee.street | <code>string</code> |  |
-| values.lessee.zipCode | <code>number</code> |  |
-| values.lessee.city | <code>string</code> |  |
-| values.lessee.phoneNumber | <code>string</code> |  |
-| values.lessee.email | <code>string</code> |  |
-| values.lessee.legalForm | <code>string</code> |  |
-| values.provision | <code>number</code> |  |
-| values.productGroup | <code>string</code> |  |
-| values.contractType | <code>string</code> |  |
-| values.paymentMethod | <code>string</code> |  |
-| values.iban | <code>string</code> |  |
-| values.ssv | <code>boolean</code> |  |
-| values.serviceFee | <code>number</code> |  |
-| values.contractByEmail | <code>boolean</code> |  |
+| values.lessee.name | <code>string</code> | lessee name |
+| values.lessee.street | <code>string</code> | lessee street |
+| values.lessee.zipCode | <code>number</code> | lessee zip code |
+| values.lessee.city | <code>string</code> | lessee city |
+| values.lessee.phoneNumber | <code>string</code> | lessee phone number |
+| values.lessee.email | <code>string</code> | lessee email |
+| values.lessee.legalForm | <code>string</code> | lessee legal form |
+| values.provision | <code>number</code> | shop provision |
+| values.productGroup | <code>string</code> | product group |
+| values.contractType | <code>string</code> | contract type |
+| values.paymentMethod | <code>string</code> | payment method ('monthly' or 'quarterly') |
+| values.iban | <code>string</code> | iban |
+| values.ssv | <code>boolean</code> | insurance value |
+| values.serviceFee | <code>number</code> | service fee |
+| values.contractByEmail | <code>boolean</code> | is contact by email required |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with Albis API |
 
 **Example**  
