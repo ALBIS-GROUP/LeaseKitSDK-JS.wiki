@@ -3,6 +3,9 @@
 
 ### SDK Functions
 
+**Get token:**
+* [[albis.getAlbisToken | albis.getAlbisToken]]
+
 **Get Leasing Rates:**
 * [[albis.getRates | albis.getRates]]
 
