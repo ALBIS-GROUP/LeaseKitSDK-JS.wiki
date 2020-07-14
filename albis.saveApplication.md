@@ -1,15 +1,15 @@
 <a name="Albis+saveApplication"></a>
 
-### albis.saveApplication(values) ⇒
-saveApplication(values) saves an application
+### albis.saveApplication(values, albisToken) ⇒ <code>number</code>
+saveApplication(values, albisToken) saves an application
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: "Number of created application"  
+**Returns**: <code>number</code> - a unique number of the application  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | values | <code>Object</code> | An object with values data |
-| values.object | <code>string</code> |  |
+| values.object | <code>string</code> | Name of the object (80 char max) |
 | values.purchasePrice | <code>number</code> |  |
 | values.downPayment | <code>number</code> |  |
 | values.leasePayments | <code>number</code> |  |
@@ -32,6 +32,7 @@ saveApplication(values) saves an application
 | values.ssv | <code>boolean</code> |  |
 | values.serviceFee | <code>number</code> |  |
 | values.contractByEmail | <code>boolean</code> |  |
+| albisToken | <code>Object</code> | object with Albis token, which lets to communicate with Albis API |
 
 **Example**  
 ```js
@@ -62,5 +63,6 @@ saveApplication(
    ssv: true,
    serviceFee: 300,
    contractByEmail: true
-})
+},
+{token: '12345'})
 ```
