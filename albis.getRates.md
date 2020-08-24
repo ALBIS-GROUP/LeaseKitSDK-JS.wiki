@@ -6,9 +6,10 @@ getRates(values, albisToken) retrieves proposed rates. Returned object is needed
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
 **Returns**: <code>Object</code> - An Object with attributes passed to the function and additional attributes:
 leaseTerm,
-value,
-insurance
-finalPayment (if there is an opportunity to shrotening the lease term)  
+rate,
+rateWithInsurance
+finalPayment (if there is an opportunity to shrotening the lease term),
+total  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -22,5 +23,5 @@ finalPayment (if there is an opportunity to shrotening the lease term)
 
 **Example**  
 ```js
-getRates({ purchasePrice: 5000, productGroup: 1, downPayment: 500, contractType: 1, paymentMethod: 'quarterly'}, , { token: '12345' })
+getRates({ purchasePrice: 5000, productGroup: 1, downPayment: 500, contractType: 1, paymentMethod: 'quarterly'}, { token: '12345' })
 ```
