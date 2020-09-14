@@ -1,6 +1,8 @@
 
 ##  Description
-* This functionality enables to have responsive information about creates Application and Documents
+* This functionality enables to have responsive information about created Application and Documents.
+* It uses AWS queuing services to take care that the notification will be delivered or the failure notification email will be sent.
+* 
 
 ## Functionality 
 
