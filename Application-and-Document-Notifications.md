@@ -1,5 +1,6 @@
 
 ##  Description
+* This functionality enables to have responsive information about creates Application and Documents
 
 ## Functionality 
 
