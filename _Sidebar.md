@@ -11,9 +11,10 @@
 
 **Leasing application:**
 * [[albis.saveApplication | albis.saveApplication]]
-<!-- * [[albis.findApplication | albis.findApplication]] -->
-<!-- * [[albis.updateApplication | albis.updateApplication]] -->
+* [[albis.findApplication | albis.findApplication]]
 
 **Other SDK functions**
 * [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.ping | albis.ping]]
+* [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
+* [[albis.getSalutations | albis.getSalutations]]
