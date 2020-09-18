@@ -1,5 +1,3 @@
-getApplicationsStatus({token: '12345'})
-```
 <a name="Albis+getSalutations"></a>
 
 ### albis.getSalutations(albisToken) ⇒ <code>Object</code>
