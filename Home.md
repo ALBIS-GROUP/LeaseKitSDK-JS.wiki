@@ -29,5 +29,7 @@ After successful integration and submission of test applications, ALBIS provides
 ### Other SDK functions
 * [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.ping | albis.ping]]
+* [[albis.getSalutations | albis.getSalutations]]
+* [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
 
 
