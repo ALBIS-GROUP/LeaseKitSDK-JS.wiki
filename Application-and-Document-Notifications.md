@@ -1,12 +1,10 @@
 
 ##  Description
-* This functionality enables to have responsive information sent to the Albis' client about created Application and Documents.
-* It uses AWS queuing services to take care that the notification will be delivered or the failure notification email will be sent.
-* In case of the problem in delivery of the notification email will be send (optional, when configured).
+This function of the ALBIS LeaseKit lets users receive the changes to the status of a leasing application and documents of the application. It uses AWS queuing services to make sure the notification of a change will be delivered or in case of a persisting error a failure notification email will be sent.
 
 ## Functionality 
 
-* Save Application with notification service enabled
+Save a leasing application and continiously receive updates of it’s status to be able to act upon it automatically.
 
 [[images/saveApplication.png]]
 
