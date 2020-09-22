@@ -4,12 +4,12 @@ This function of the ALBIS LeaseKit lets users receive the changes to the status
 
 ## Functionality 
 
-Save a leasing application and continiously receive updates of it’s status to be able to act upon it automatically.
+Save a leasing application and continuously receive updates of its status to be able to act upon it automatically.
 
 [[images/saveApplication.png]]
 
-To enable notifications to be delivered at the receiver endpoint you need to provide a `receiverEndpoint`. When it is passed in the payload the json object post will be send. 
+To enable notifications to be delivered to the receiver endpoint a `receiverEndpoint` needs to be provided. When it is passed in the payload the JSON object post will be sent. 
 
-By placing `receiverToken` in the payload you will receive it in the notification payload. It can be used to validate delivered notification - you will have the same one that you pass in the saveApplication. If `receiverToken` is not passed or is empty then it will be generated and returned in the response of saveApplication.
+By placing `receiverToken` in the payload the notification payload will contain it to validate the notification - it is the same that is passed in the saveApplication. If `receiverToken` is not passed or is empty then it will be generated and returned with the response of saveApplication.
 
 [[images/popsub.png]]
