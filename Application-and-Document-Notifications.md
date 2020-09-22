@@ -8,6 +8,8 @@ Save a leasing application and continuously receive updates of its status to be 
 
 [[images/saveApplication.png]]
 
+## Calling saveApplication
+
 1. Any corporate data center wanting to create an Application in Albis Portal integrates with LeaseKit SDK. By providing necessary payload for `saveApplication` method new leasing application can be created.
 2. Execute `albis.saveApplication` from LeaseKit SDK
 3. Resource `saveApplication` JSON object payload example:
