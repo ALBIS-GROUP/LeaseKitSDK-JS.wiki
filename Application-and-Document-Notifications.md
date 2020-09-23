@@ -15,21 +15,21 @@ Save a leasing application and continuously receive updates of its status to be 
 3. Resource `saveApplication` JSON object payload example:
 
 ```
-request:
-{
-     [...]
-     "receiverEndpoint": "company.com/endpoint/shop2",
-     "receiverFailEmails": "['abc@gmail.com', 'abc2@gmail.com']",
-     "receiverToken": "056961c2-341f-44cc-bc4d-02f7bf9d9c81",
-     [...]
-}
-response:
-{
-    "jsonrpc": "2.0",
-    "result": 271385,
-    "id": "2020-09-14T15:31:47.946Z",
-    "receiverToken": "056961c2-341f-44cc-bc4d-02f7bf9d9c81"
-}
+    request:
+    {
+        [...]
+        "receiverEndpoint": "company.com/endpoint/shop2",
+        "receiverFailEmails": "['abc@gmail.com', 'abc2@gmail.com']",
+        "receiverToken": "056961c2-341f-44cc-bc4d-02f7bf9d9c81",
+        [...]
+    }
+    response:
+    {
+        "jsonrpc": "2.0",
+        "result": 271385,
+        "id": "2020-09-14T15:31:47.946Z",
+        "receiverToken": "056961c2-341f-44cc-bc4d-02f7bf9d9c81"
+    }
 ```
 
 
@@ -40,6 +40,8 @@ By placing `receiverToken` in the payload the notification payload will contain 
 [[images/popsub.png]]
 
 ## Application and Document notification update
+
+
 
 1. Alibis portal API triggers application and document updates in the form of notifications. It uses AWS delivery service to do the job. It only sends the notification when necessary parameters were provided in the saveApplication LeaseKit SDK method.
 2. Notification service will handover the notification status and deliver it to the receiver endpoint.
