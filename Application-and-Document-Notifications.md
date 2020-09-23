@@ -14,7 +14,8 @@ Save a leasing application and continuously receive updates of its status to be 
 2. Execute `albis.saveApplication` from LeaseKit SDK
 3. Resource `saveApplication` JSON object payload example:
 
-`request:
+```
+request:
 {
      [...]
      "receiverEndpoint": "company.com/endpoint/shop2",
@@ -28,7 +29,8 @@ response:
     "result": 271385,
     "id": "2020-09-14T15:31:47.946Z",
     "receiverToken": "056961c2-341f-44cc-bc4d-02f7bf9d9c81"
-}`
+}
+```
 
 
 To enable notifications to be delivered to the receiver endpoint a `receiverEndpoint` needs to be provided. When it is passed in the payload the JSON object post will be sent. 
