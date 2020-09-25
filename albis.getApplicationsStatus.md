@@ -1,7 +1,7 @@
 <a name="Albis+getApplicationsStatus"></a>
 
 ### albis.getApplicationsStatus(albisToken) ⇒ <code>Object</code>
-getApplicationsStatus() get an array of all posible application status
+getApplicationsStatus(albisToken) get an array of all posible application status
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
 **Returns**: <code>Object</code> - An object with array of possible application status (plural)  
