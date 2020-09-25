@@ -15,7 +15,8 @@
 * [[albis.findApplication | albis.findApplication]]
 
 **Other SDK functions**
-* [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.ping | albis.ping]]
+* [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
 * [[albis.getSalutations | albis.getSalutations]]
+* [[albis.uploadDocuments | albis.uploadDocuments]]
