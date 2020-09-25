@@ -11,6 +11,7 @@
 
 **Leasing application:**
 * [[albis.saveApplication | albis.saveApplication]]
+* [[albis.updateApplication | albis.updateApplication]]
 * [[albis.findApplication | albis.findApplication]]
 
 **Other SDK functions**
