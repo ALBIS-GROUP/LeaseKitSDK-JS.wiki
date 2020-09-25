@@ -1,4 +1,4 @@
-### albis.saveApplication(values, albisToken, jsonrpc, id) ⇒ <code>Object</code>
+### albis.saveApplication(values, albisToken) ⇒ <code>Object</code>
 saveApplication(values, albisToken) saves an application
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
@@ -11,12 +11,11 @@ saveApplication(values, albisToken) saves an application
 | values.contractType | <code>number</code> | contract type |
 | values.downPayment | <code>number</code> | down payment |
 | values.finalPayment | <code>number</code> | final payment (returned from getRates() method) |
-| values.hid400 | <code>number</code> | salesman number (Albis provides this number for each shop) |
 | values.iban | <code>string</code> | iban |
 | values.lessee | <code>Object</code> | lessee data |
 | values.lessee.city | <code>string</code> | lessee city |
 | values.lessee.email | <code>string</code> | lessee email |
-| values.lessee.legalForm | <code>string</code> | lessee legal form |
+| values.lessee.legalForm | <code>number</code> | lessee legal form |
 | values.lessee.name | <code>string</code> | lessee name |
 | values.lessee.phoneNumber | <code>string</code> | lessee phone number |
 | values.lessee.street | <code>string</code> | lessee street |
@@ -31,9 +30,9 @@ saveApplication(values, albisToken) saves an application
 | values.lessee.manager.zipCode | <code>string</code> | lessee's manager zip code |
 | values.leaseTerm | <code>number</code> | lease term (returned from getRates() method) |
 | values.object | <code>string</code> | name of the object (80 char max) |
-| values.paymentMethod | <code>string</code> | payment method ('monthly' or 'quarterly') |
+| values.paymentMethod | <code>number</code> | payment method |
 | values.productGroup | <code>number</code> | product group |
-| values.promotion_id | <code>string</code> | lease term (returned from getRates() if conditions matched any promotion) |
+| values.promotionId | <code>string</code> | lease term (returned from getRates() if conditions matched any promotion) |
 | values.purchasePrice | <code>number</code> | purchase price (object value) |
 | values.rate | <code>number</code> | rate (returned from getRates() method) |
 | values.rateWithInsurance | <code>number</code> | rate with insurance (returned from getRates() method) |
@@ -46,12 +45,12 @@ saveApplication(values, albisToken) saves an application
 | values.retailer.telnr | <code>string</code> | retailer (supplier) phone number |
 | values.retailer.zipCode | <code>string</code> | retailer (supplier) zip code |
 | values.receiverEndpoint | <code>string</code> | endpoint address where requests about application/documentation updates should be delivered (optional) |
-| values.receiverFailEmails | <code>Array.&lt;Object&gt;</code> | array of emails where info about connection with reveiver endpoint should be delivered (optional) |
-| values.residualValue |  | required if contract type equals 2 |
+| values.receiverFailEmails | <code>Array.&lt;Object&gt;</code> | array of string emails where info about connection with reveiver endpoint should be delivered (optional) |
+| values.residualValuePercent |  | required if contract type equals 2 |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with SDK API (returned from getAlbisToken() method) |
 | response.result |  | a unique number of the application |
-| jsonrpc |  | "2.0" |
-| id |  | json rpc lib id |
+| response.jsonrpc |  | "2.0" |
+| response.id |  | json rpc lib id |
 
 **Example**  
 ```js
@@ -70,7 +69,7 @@ saveApplication(
      zipCode: '50000',
      phoneNumber: '+48500000000',
      email: 'abc@gmail.com',
-     legalForm: 'GmbH',
+     legalForm: 1,
      manager: {
        salutation: 1,
        firstName: 'Johanna',
@@ -83,9 +82,9 @@ saveApplication(
    },
    leaseTerm: 12,
    object: 'Fridge VW',
-   paymentMethod: 'quarterly',
+   paymentMethod: 1,
    productGroup: 1,
-   promotion_id: 'xyz',
+   promotionId: 'xyz',
    purchasePrice: 5000,
    rate: 300,
    rateWithInsurance: 323,
