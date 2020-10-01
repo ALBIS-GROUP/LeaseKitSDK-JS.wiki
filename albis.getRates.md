@@ -18,10 +18,10 @@ total
 | values.productGroup | <code>number</code> | Product group of chosen products |
 | [values.downPayment] | <code>number</code> | Net value of down payment [EUR]. Default 0 |
 | values.contractType | <code>number</code> | Contract type |
-| values.paymentMethod | <code>string</code> | Payment options - possible values: 'quarterly' or 'monthly' |
+| values.paymentMethod | <code>number</code> | Payment options |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with Albis API |
 
 **Example**  
 ```js
-getRates({ purchasePrice: 5000, productGroup: 1, downPayment: 500, contractType: 1, paymentMethod: 'quarterly'}, { token: '12345' })
+getRates({ purchasePrice: 5000, productGroup: 1, downPayment: 500, contractType: 1, paymentMethod: 1}, { token: '12345' })
 ```
