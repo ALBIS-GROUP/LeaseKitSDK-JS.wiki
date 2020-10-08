@@ -29,8 +29,6 @@ updateApplication(values, albisToken) updates an application
 | values.purchasePrice | <code>number</code> | purchase price (object value) |
 | values.rate | <code>number</code> | rate (returned from getRates() method) |
 | values.reference | <code>string</code> | application reference (helper for shop employees) |
-<!-- | values.receiverEndpoint | <code>string</code> | endpoint address where requests about application/documentation updates should be delivered (optional) | -->
-<!-- | values.receiverFailEmails | <code>Array.&lt;Object&gt;</code> | array of string emails where info about connection with reveiver endpoint should be delivered (optional) | -->
 | values.residualValuePercent |  | required if contract type equals 2 |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with SDK API (returned from getAlbisToken() method) |
 | response.result |  | a unique number of the application |
