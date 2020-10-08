@@ -64,8 +64,8 @@ updateApplication(
    purchasePrice: 5000,
    rate: 300,
    reference: 'abc123',
-   receiverEndpoint: 'company.com/endpoint',
-   receiverFailEmails: ['abc@gmail.com', 'abc2@gmail.com']
+   <!-- receiverEndpoint: 'company.com/endpoint', -->
+   <!-- receiverFailEmails: ['abc@gmail.com', 'abc2@gmail.com'] -->
 },
 {token: '12345'})
 ```
