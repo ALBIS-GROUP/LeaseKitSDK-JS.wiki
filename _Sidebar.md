@@ -20,3 +20,6 @@
 * [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
 * [[albis.getSalutations | albis.getSalutations]]
 * [[albis.uploadDocuments | albis.uploadDocuments]]
+* [[albis.echo | albis.echo]]
+* [[albis.getDocuments | albis.getDocuments]]
+* [[albis.changePassword | albis.changePassword]]
