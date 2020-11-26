@@ -31,5 +31,7 @@ After successful integration and submission of test applications, ALBIS provides
 * [[albis.ping | albis.ping]]
 * [[albis.getSalutations | albis.getSalutations]]
 * [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
-
+* [[albis.echo | albis.echo]]
+* [[albis.getDocuments | albis.getDocuments]]
+* [[albis.changePassword | albis.changePassword]]
 
