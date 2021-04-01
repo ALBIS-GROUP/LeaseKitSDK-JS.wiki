@@ -1,20 +1,27 @@
 <a name="Albis+getDocuments"></a>
 
-### albis.getDocuments(applicationId, purchasePrice, iban, rate, albisToken) ⇒ <code>Object</code>
-getDocuments(applicationId, purchasePrice, iban, rate, albisToken) returns needed documents
+### albis.getDocuments(applicationId, albisToken) ⇒ [<code>ResponseGetDocuments</code>](#ResponseGetDocuments)
+getDocuments(applicationId, albisToken) returns needed documents. Warning: this function needs sometimes (rare) even up to 2mins for response
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: <code>Object</code> - returns Base64 string (pdf file)  
+**Returns**: [<code>ResponseGetDocuments</code>](#ResponseGetDocuments) - response object  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | applicationId | <code>number</code> | application number |
-| purchasePrice | <code>number</code> | purchase price |
-| iban | <code>string</code> | iban |
-| rate | <code>number</code> | rate |
 | albisToken | <code>Object</code> | object with Albis token, which lets to communicate with Albis API |
 
 **Example**  
 ```js
-getDocuments(123456, 5000, "DE88100900001234567892", 300, {token: 12345})
+Albis.getDocuments(123456, { token: 12345 })
 ```
+
+### ResponseGetDocuments : <code>Object</code>
+**Kind**: global typedef  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| response.id | <code>string</code> | json rpc lib id |
+| response.jsonrpc | <code>string</code> | json rpc version number ("2.0") |
+| response.result | <code>string</code> | base64 string (i.e. a PDF file) |
