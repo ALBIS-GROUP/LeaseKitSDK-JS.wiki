@@ -1,10 +1,10 @@
 <a name="Albis+getLegalForms"></a>
 
-### albis.getLegalForms(albisToken) ⇒ <code>Object</code>
+### albis.getLegalForms(albisToken) ⇒ [<code>ResponseGetLegalForms</code>](#ResponseGetLegalForms)
 getLegalForms(albisToken) get a map of all legal forms (needed for lessee data)
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: <code>Object</code> - An object with legal forms and their respective IDs  
+**Returns**: [<code>ResponseGetLegalForms</code>](#ResponseGetLegalForms) - response object  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -12,5 +12,17 @@ getLegalForms(albisToken) get a map of all legal forms (needed for lessee data)
 
 **Example**  
 ```js
-getLegalForms({token: '12345'})
+Albis.getLegalForms({ token: '12345' })
 ```
+
+<a name="ResponseGetLegalForms"></a>
+
+### ResponseGetLegalForms : <code>Object</code>
+**Kind**: global typedef  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| response.id | <code>string</code> | json rpc lib id |
+| response.jsonrpc | <code>string</code> | json rpc version number ("2.0") |
+| response.result | <code>Array.&lt;Object&gt;</code> | array of objects like: {   id: 1,   text: 'GmbH' } |
