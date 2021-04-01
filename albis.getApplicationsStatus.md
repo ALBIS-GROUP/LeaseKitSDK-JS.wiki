@@ -1,10 +1,10 @@
 <a name="Albis+getApplicationsStatus"></a>
 
-### albis.getApplicationsStatus(albisToken) ⇒ <code>Object</code>
+### albis.getApplicationsStatus(albisToken) ⇒ [<code>ResponseGetApplicationsStatus</code>](#ResponseGetApplicationsStatus)
 getApplicationsStatus(albisToken) get an array of all posible application status
 
 **Kind**: instance method of [<code>Albis</code>](#Albis)  
-**Returns**: <code>Object</code> - An object with array of possible application status (plural)  
+**Returns**: [<code>ResponseGetApplicationsStatus</code>](#ResponseGetApplicationsStatus) - response  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -12,5 +12,17 @@ getApplicationsStatus(albisToken) get an array of all posible application status
 
 **Example**  
 ```js
-getApplicationsStatus({token: '12345'})
+Albis.getApplicationsStatus({ token: '12345' })
 ```
+
+<a name="ResponseGetApplicationsStatus"></a>
+
+### ResponseGetApplicationsStatus : <code>Object</code>
+**Kind**: global typedef  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| response.id | <code>string</code> | json rpc lib id |
+| response.jsonrpc | <code>string</code> | json rpc version number ("2.0") |
+| response.result | <code>Array.&lt;string&gt;</code> | array of strings with names of applications status |
