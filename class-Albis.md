@@ -1,27 +1,3 @@
-<a name="Albis"></a>
-
-## Albis
-An Albis class
-
-**Kind**: global class  
-
-* [Albis](#Albis)
-    * [new Albis(settings)](#new_Albis_new)
-    * [.getAlbisToken()](#Albis+getAlbisToken) ⇒ [<code>ResponseGetAlbisToken</code>](#ResponseGetAlbisToken)
-    * [.ping(albisToken)](#Albis+ping) ⇒ [<code>ResponsePing</code>](#ResponsePing)
-    * [.echo([data], albisToken)](#Albis+echo) ⇒ [<code>ResponseEcho</code>](#ResponseEcho)
-    * [.getDocuments(applicationId, albisToken)](#Albis+getDocuments) ⇒ [<code>ResponseGetDocuments</code>](#ResponseGetDocuments)
-    * [.changePassword([albisNewPassword], [auth0NewPassword], albisToken)](#Albis+changePassword) ⇒ [<code>ResponseChangePassword</code>](#ResponseChangePassword)
-    * [.getRates(values, albisToken)](#Albis+getRates) ⇒ [<code>ResponseGetRates</code>](#ResponseGetRates)
-    * [.saveApplication(values, albisToken)](#Albis+saveApplication) ⇒ [<code>ResponseSaveApplication</code>](#ResponseSaveApplication)
-    * [.updateApplication(values, albisToken)](#Albis+updateApplication) ⇒ [<code>ResponseUpdateApplication</code>](#ResponseUpdateApplication)
-    * [.findApplication(id, albisToken)](#Albis+findApplication) ⇒ [<code>ResponseFindApplication</code>](#ResponseFindApplication)
-    * [.getLegalForms(albisToken)](#Albis+getLegalForms) ⇒ [<code>ResponseGetLegalForms</code>](#ResponseGetLegalForms)
-    * [.getApplicationsStatus(albisToken)](#Albis+getApplicationsStatus) ⇒ [<code>ResponseGetApplicationsStatus</code>](#ResponseGetApplicationsStatus)
-    * [.uploadDocuments(id, documents, albisToken)](#Albis+uploadDocuments) ⇒ [<code>ResponseUploadDocuments</code>](#ResponseUploadDocuments)
-    * [.getSalutations(albisToken)](#Albis+getSalutations) ⇒ [<code>ResponseGetSalutations</code>](#ResponseGetSalutations)
-    * [.logout(albisToken)](#Albis+logout) ⇒ [<code>ResponseLogout</code>](#ResponseLogout)
-
 <a name="new_Albis_new"></a>
 
 ### new Albis(settings)
