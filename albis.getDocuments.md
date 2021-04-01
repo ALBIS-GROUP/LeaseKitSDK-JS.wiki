@@ -15,6 +15,7 @@ getDocuments(applicationId, albisToken) returns needed documents. Warning: this 
 ```js
 Albis.getDocuments(123456, { token: 12345 })
 ```
+<a name="ResponseGetDocuments"></a>
 
 ### ResponseGetDocuments : <code>Object</code>
 **Kind**: global typedef  
