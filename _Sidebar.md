@@ -23,3 +23,4 @@
 * [[albis.echo | albis.echo]]
 * [[albis.getDocuments | albis.getDocuments]]
 * [[albis.changePassword | albis.changePassword]]
+* [[albis.logout | albis.logout]]
