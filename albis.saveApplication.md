@@ -28,7 +28,7 @@ saveApplication(values, albisToken) saves an application
 | values.lessee.manager.firstName | <code>string</code> | lessee's manager first name |
 | values.lessee.manager.lastName | <code>string</code> | lessee's manager last name |
 | [values.lessee.manager.phoneNumber] | <code>string</code> | lessee's manager phone number (optional) |
-| values.lessee.manager.salutation | <code>string</code> | lessee's manager salutation form (result of getSalutations() method) |
+| values.lessee.manager.salutation | <code>integer</code> | lessee's manager salutation form id (result of getSalutations() method) |
 | values.lessee.manager.street | <code>string</code> | lessee's manager street |
 | values.lessee.manager.zipCode | <code>string</code> | lessee's manager zip code |
 | values.leaseTerm | <code>number</code> | lease term (returned from getRates() method) |
