@@ -23,15 +23,17 @@ After successful integration and submission of test applications, ALBIS provides
 
 ### Leasing application:
 * [[albis.saveApplication | albis.saveApplication]]
-<!-- * [[albis.findApplication | albis.findApplication]] -->
-<!-- * [[albis.updateApplication | albis.updateApplication]] -->
+* [[albis.updateApplication | albis.updateApplication]]
+* [[albis.findApplication | albis.findApplication]]
 
 ### Other SDK functions
-* [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.ping | albis.ping]]
-* [[albis.getSalutations | albis.getSalutations]]
+* [[albis.getLegalForms | albis.getLegalForms]]
 * [[albis.getApplicationsStatus | albis.getApplicationsStatus]]
+* [[albis.getSalutations | albis.getSalutations]]
+* [[albis.uploadDocuments | albis.uploadDocuments]]
 * [[albis.echo | albis.echo]]
 * [[albis.getDocuments | albis.getDocuments]]
 * [[albis.changePassword | albis.changePassword]]
+* [[albis.logout | albis.logout]]
 
